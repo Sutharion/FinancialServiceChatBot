@@ -1,0 +1,21 @@
+{
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "process_user_query",
+        "description": "MANDATORY tool for ALL financial queries. Automatically processes ANY user question about companies, market data, financial analysis, or business insights. This tool MUST be used for every user query - it handles classification, SQL queries, vector search, and provides comprehensive results.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "user_query": {
+              "type": "string",
+              "description": "The user's natural language query about financial data, companies, market information, or any business question"
+            }
+          },
+          "required": ["user_query"]
+        }
+      }
+    }
+  ]
+}

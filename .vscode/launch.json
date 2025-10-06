@@ -1,0 +1,41 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Ingestion",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/ingestion/test_single_document.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}/ingestion",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/ingestion"
+            },
+            "justMyCode": false
+        },
+        {
+            "name": "Debug Full Ingestion",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/ingestion/ingest_documents.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}/ingestion",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/ingestion"
+            },
+            "justMyCode": false
+        },
+        {
+            "name": "Debug LLM Extractor",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/ingestion/llm_extractor.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}/ingestion",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/ingestion"
+            },
+            "justMyCode": false
+        }
+    ]
+}

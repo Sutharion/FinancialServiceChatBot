@@ -1,0 +1,9 @@
+{
+    "python.defaultInterpreterPath": "/Users/sprabu/.pyenv/shims/python3",
+    "python.terminal.activateEnvironment": true,
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    "python.envFile": "${workspaceFolder}/.env",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/ingestion"
+    ]
+}
